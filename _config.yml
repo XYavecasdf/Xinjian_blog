@@ -1,0 +1,29 @@
+# Site settings
+title: Xinjian's Blog
+description: My daily blog consisting of new discoveries and aha! moments in study and life
+baseurl: "" # the subpath of your site, e.g. /blog
+url: "https://xyavecasdf.github.io" # the base hostname & protocol for your site
+
+# Build settings
+markdown: kramdown
+theme: minima
+permalink: /:year/:month/:day/:title/
+
+# Author information
+author:
+  name: Xinjian
+
+# Plugins
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+# Exclude from processing
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor/bundle/
+  - vendor/cache/
+  - vendor/gems/
+  - vendor/ruby/
