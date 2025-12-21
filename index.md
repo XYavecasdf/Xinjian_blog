@@ -11,7 +11,3 @@ This blog is a collection of thoughts, learnings, and experiences from my journe
 ## About Me
 
 I share my insights and discoveries as I learn and grow. You can also find me on my [personal blog at WordPress](https://zhudashi.wordpress.com).
-
-## Latest Posts
-
-Below you'll find my most recent posts:

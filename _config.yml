@@ -13,15 +13,10 @@ permalink: /:year/:month/:day/:title/
 author:
   name: Xinjian
 
-# Pagination
-paginate: 5
-paginate_path: "/page:num/"
-
 # Plugins
 plugins:
   - jekyll-feed
   - jekyll-seo-tag
-  - jekyll-paginate
 
 # Exclude from processing
 exclude:
