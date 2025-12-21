@@ -1,12 +1,12 @@
 # Xinjian's Blog
 
-My daily blog consisting of new discoveries and aha! moments in study and life.
+My daily blog which consists of discoveries and aha! moments in study and life.
 
 🌐 **Visit the blog at**: [xyavecasdf.github.io](https://xyavecasdf.github.io)
 
 ## About
 
-This is a Jekyll-based blog hosted on GitHub Pages. It documents my journey of learning and discovery in technology and life.
+Physics/EE/math/quantum computing/AI/social sciences/daily entries
 
 ## Local Development
 
